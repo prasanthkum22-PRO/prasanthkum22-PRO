@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="100%" role="img" aria-label="K. Prasanth — Electronics and Communication Engineering">
+  <style>
+    .index { font: 500 12px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #9B87F5; letter-spacing: 3px; }
+    .name { font: 700 62px 'Segoe UI', system-ui, -apple-system, sans-serif; fill: #ECEEF2; letter-spacing: -1px; }
+    .role { font: 400 19px 'Segoe UI', system-ui, sans-serif; fill: #9CA3AF; letter-spacing: 0.2px; }
+    .loc { font: 400 12px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #60A5FA; letter-spacing: 1.5px; }
+  </style>
+  <rect width="1200" height="220" fill="#0D1117"/>
+  <line x1="0" y1="219" x2="1200" y2="219" stroke="#232730" stroke-width="1"/>
+  <text x="4" y="42" class="index">01  —  INTRODUCTION</text>
+  <text x="0" y="122" class="name">K. PRASANTH</text>
+  <text x="2" y="162" class="role">Electronics &amp; Communication Engineering</text>
+  <text x="2" y="188" class="role">Developer  ·  VLSI Explorer  ·  Technology Enthusiast</text>
+  <text x="1196" y="42" text-anchor="end" class="loc">VELLORE, INDIA</text>
+  <line x1="1108" y1="184" x2="1196" y2="184" stroke="#60A5FA" stroke-width="1.5"/>
+  <line x1="1064" y1="184" x2="1098" y2="184" stroke="#9B87F5" stroke-width="1.5"/>
+</svg>
