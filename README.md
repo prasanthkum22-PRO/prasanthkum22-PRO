@@ -53,80 +53,14 @@
 <br />
 <img src="./assets/divider.svg" alt="" width="100%" />
 
-## `01` &nbsp;Areas of Interest &amp; Focus
+## `01` &nbsp;About Me
 
-> *Exploring the connection between software and hardware engineering — from silicon RTL to modern web apps.*
-
-<div align="center">
-  <img src="./assets/bento-domains.svg" alt="Bento grid showing VLSI & Digital Design, Software Development, Embedded Systems & IoT, and AI & Hardware Acceleration" width="100%" />
-</div>
-
-<details>
-<summary><b>Open developer profile card (<code>whoami.js</code>)</b></summary>
-<br />
-
-```js
-const prasanth = {
-  name: "K. Prasanth",
-  degree: "B.E. Electronics & Communication Engineering",
-  college: "GTEC Engineering College, Vellore",
-  location: "Vellore / Arni, Tamil Nadu, India",
-  roles: ["Web Developer", "UI Designer", "Aspiring VLSI Engineer"],
-  diploma: "HDCA Honors — Grade A (All 10 Subjects)",
-  philosophy: "Build clearly. Document honestly. Keep improving.",
-  contact: "prasanth.kum22@gmail.com",
-};
-```
-
-</details>
+I'm **K. Prasanth**, an **Electronics & Communication Engineering student** at GTEC Engineering College, Vellore, and a freelance **Web Developer & UI Designer**. I enjoy exploring the connection between software and hardware — building modern web applications, experimenting with ESP32/STM32 IoT systems, and learning digital design with Verilog HDL and open-source VLSI tools.
 
 <br />
 <img src="./assets/divider.svg" alt="" width="100%" />
 
-## `02` &nbsp;Spotlight — AI Shape Classifier (`RTL → GDSII`)
-
-<div align="center">
-  <img src="./assets/vlsi-flow.svg" alt="AI Shape Classifier RTL-to-GDSII flow: 64-16-3 Q8 MLP through Verilog, Icarus, Yosys, OpenROAD SKY130HD, KLayout, and final GDSII" width="100%" />
-</div>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/ARCH-64%E2%86%9216%E2%86%923%20Q8%20MLP-161B22?style=flat-square" alt="Architecture 64-16-3 Q8 MLP" />
-  <img src="https://img.shields.io/badge/YOSYS%20v1-51%2C154%20wires%20%7C%20156%2C699%20cells-7C3AED?style=flat-square" alt="Yosys baseline stats" />
-  <img src="https://img.shields.io/badge/GDSII-~8.4%20MiB%20(SKY130HD)-A855F7?style=flat-square" alt="GDSII size ~8.4 MiB" />
-  <img src="https://img.shields.io/badge/KLAYOUT-LVS%20Match%20%7C%20BEOL%20DRC%200-0891B2?style=flat-square" alt="KLayout LVS match, BEOL DRC 0" />
-</p>
-
-<div align="center">
-  <a href="https://github.com/prasanthkum22-PRO/AI-Shape-Classifier-RTL-to-GDSII"><b>Source Repository</b></a>
-  &nbsp;&nbsp;•&nbsp;&nbsp;
-  <a href="https://prasanthkum22-pro.github.io/AI-Shape-Classifier-RTL-to-GDSII/"><b>Interactive Documentation</b></a>
-</div>
-
-<details>
-<summary><b>View Yosys &amp; KLayout GDSII screenshots + engineering notes</b></summary>
-<br />
-
-<table width="100%">
-  <tr>
-    <td width="50%" align="center">
-      <img src="https://raw.githubusercontent.com/prasanthkum22-PRO/AI-Shape-Classifier-RTL-to-GDSII/main/assets/images/02_yosys_synth_stats.png" alt="Yosys synthesis statistics" width="100%" />
-      <br /><sub><b>Yosys Synthesis Stats (v1 combinational baseline)</b></sub>
-    </td>
-    <td width="50%" align="center">
-      <img src="https://raw.githubusercontent.com/prasanthkum22-PRO/AI-Shape-Classifier-RTL-to-GDSII/main/assets/images/04_klayout_gds_full_overview.png" alt="KLayout full GDSII layout overview" width="100%" />
-      <br /><sub><b>KLayout 0.30.0 — Full <code>final_layout.gds</code> overview</b></sub>
-    </td>
-  </tr>
-</table>
-
-> **Honesty Note:** FEOL DRC checks were disabled in the supplied runset and simulation covers 3 representative vectors (`circle`, `square`, `triangle`). This is an **educational RTL-to-GDSII flow** — *not* foundry sign-off or a fabricated chip.
-
-</details>
-
-<br />
-<img src="./assets/divider.svg" alt="" width="100%" />
-
-## `03` &nbsp;Selected Projects
+## `02` &nbsp;Selected Projects
 
 <table width="100%">
   <tr>
@@ -182,6 +116,7 @@ const prasanth = {
 
 | Project | Summary | Stack | Link |
 | :--- | :--- | :--- | :---: |
+| **AI Shape Classifier (RTL → GDSII)** | 64→16→3 Q8 fixed-point MLP in Verilog HDL through Yosys, OpenROAD SKY130HD &amp; KLayout. | Verilog · OpenROAD | [Repo](https://github.com/prasanthkum22-PRO/AI-Shape-Classifier-RTL-to-GDSII) · [Docs](https://prasanthkum22-pro.github.io/AI-Shape-Classifier-RTL-to-GDSII/) |
 | **Kenko AI (MediBridge)** | AI telehealth hub with `faster-whisper` STT, Ollama LLM, medical OCR, FastAPI &amp; React 19. | FastAPI · React · Ollama | [Repo](https://github.com/prasanthkum22-PRO/kenko-ai) |
 | **Desktop Pet 3D** | Local Windows overlay with upload-to-3D pipeline (OpenCV GrabCut) &amp; 3D gaze tracking. | Python · PySide6 · OpenCV | [Repo](https://github.com/prasanthkum22-PRO/Desktop_Pet) |
 | **Avenito** | Repository initialized — documentation and overview coming soon. | In Progress | [Repo](https://github.com/prasanthkum22-PRO/Avenito-) |
@@ -195,7 +130,7 @@ const prasanth = {
 <br />
 <img src="./assets/divider.svg" alt="" width="100%" />
 
-## `04` &nbsp;Education
+## `03` &nbsp;Education
 
 <div align="center">
   <img src="./assets/edu-timeline.svg" alt="Education timeline: JVM Schools Arni, HDCA Honors Diploma Grade A at CSC Arni (Jul 2024 – Jul 2025), and B.E. ECE at GTEC Engineering College Vellore (Present)" width="100%" />
@@ -204,7 +139,7 @@ const prasanth = {
 <br />
 <img src="./assets/divider.svg" alt="" width="100%" />
 
-## `05` &nbsp;Activity &amp; Stats
+## `04` &nbsp;Activity &amp; Stats
 
 <div align="center">
   <img height="168em" src="https://github-readme-stats.vercel.app/api?username=prasanthkum22-PRO&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=22D3EE&text_color=E6EDF3&ring_color=7C3AED" alt="GitHub Stats" />
