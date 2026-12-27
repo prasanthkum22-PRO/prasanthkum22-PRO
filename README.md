@@ -51,14 +51,14 @@
 </div>
 
 <br />
-<img src="./assets/divider.svg" alt="" width="100%" />
+---
 
 ## `01` &nbsp;About Me
 
 I'm **K. Prasanth**, an **Electronics & Communication Engineering student** at GTEC Engineering College, Vellore, and a freelance **Web Developer & UI Designer**. I enjoy exploring the connection between software and hardware — building modern web applications, experimenting with ESP32/STM32 IoT systems, and learning digital design with Verilog HDL and open-source VLSI tools.
 
 <br />
-<img src="./assets/divider.svg" alt="" width="100%" />
+---
 
 ## `02` &nbsp;Selected Projects
 
@@ -128,7 +128,7 @@ I'm **K. Prasanth**, an **Electronics & Communication Engineering student** at G
 </details>
 
 <br />
-<img src="./assets/divider.svg" alt="" width="100%" />
+---
 
 ## `03` &nbsp;Education
 
@@ -137,7 +137,7 @@ I'm **K. Prasanth**, an **Electronics & Communication Engineering student** at G
 </div>
 
 <br />
-<img src="./assets/divider.svg" alt="" width="100%" />
+---
 
 ## `04` &nbsp;Activity &amp; Stats
 
