@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 420" width="100%" role="img" aria-label="Education, Skills, Work Process, and Engineering Quote">
+  <defs>
+    <linearGradient id="crimsonCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B0A0A"/>
+      <stop offset="52%" stop-color="#7F1D1D"/>
+      <stop offset="100%" stop-color="#1A0505"/>
+    </linearGradient>
+    <style>
+      .secTitle { font: 800 18px 'Segoe UI', system-ui, sans-serif; fill: #F5F5F5; letter-spacing: 1px; }
+      .redLabel { font: 700 10.5px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #EF4444; letter-spacing: 1.5px; }
+      .eduTitle { font: 700 13.5px 'Segoe UI', system-ui, sans-serif; fill: #F5F5F5; }
+      .eduSub { font: 400 11.5px 'Segoe UI', system-ui, sans-serif; fill: #9CA3AF; }
+      .eduDate { font: 600 10.5px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #EF4444; }
+      .chipTxt { font: 600 10px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #E5E7EB; letter-spacing: 0.6px; }
+      .stepNum { font: 800 15px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #EF4444; }
+      .stepTitle { font: 700 12px 'Segoe UI', system-ui, sans-serif; fill: #EF4444; letter-spacing: 0.8px; }
+      .stepDesc { font: 400 11px 'Segoe UI', system-ui, sans-serif; fill: #A1A1AA; }
+      .quoteMark { font: 900 54px Georgia, serif; fill: #EF4444; }
+      .quoteTxt { font: 500 19px 'Segoe UI', system-ui, sans-serif; fill: #F5F5F5; }
+      .sig { font: italic 400 28px Georgia, serif; fill: #FFFFFF; }
+      .quoteFoot { font: 700 10.5px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #FCA5A5; letter-spacing: 1.4px; }
+    </style>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect width="1120" height="420" rx="14" fill="#0B0B0D" stroke="#262626" stroke-width="1.2"/>
+
+  <!-- COLUMN 1: EDUCATION & SKILLS -->
+  <g transform="translate(34, 34)">
+    <text x="0" y="18" class="secTitle">EDUCATION &amp; SKILLS</text>
+    <line x1="0" y1="30" x2="386" y2="30" stroke="#262626" stroke-width="1"/>
+
+    <text x="0" y="58" class="redLabel">EDUCATION</text>
+
+    <text x="0" y="84" class="eduTitle">B.E. Electronics &amp; Comm. Engg.</text>
+    <text x="318" y="84" class="eduDate">PRESENT</text>
+    <text x="0" y="102" class="eduSub">GTEC Engineering College, Vellore</text>
+    <line x1="0" y1="116" x2="386" y2="116" stroke="#1F1F23" stroke-width="1"/>
+
+    <text x="0" y="140" class="eduTitle">HDCA Honors Diploma</text>
+    <text x="292" y="140" class="eduDate">2024 – 2025</text>
+    <text x="0" y="158" class="eduSub">CSC, Arni — Grade A (All 10 Subjects)</text>
+    <line x1="0" y1="172" x2="386" y2="172" stroke="#1F1F23" stroke-width="1"/>
+
+    <text x="0" y="196" class="eduTitle">School Education</text>
+    <text x="0" y="214" class="eduSub">JVM Schools, Arni</text>
+
+    <text x="0" y="250" class="redLabel">SKILLS &amp; TOOLS</text>
+
+    <!-- Row 1 -->
+    <rect x="0" y="264" width="76" height="28" rx="5" fill="#141417" stroke="#2E2E33"/>
+    <text x="16" y="282" class="chipTxt">HTML5</text>
+    <rect x="86" y="264" width="66" height="28" rx="5" fill="#141417" stroke="#2E2E33"/>
+    <text x="103" y="282" class="chipTxt">CSS3</text>
+    <rect x="162" y="264" width="102" height="28" rx="5" fill="#141417" stroke="#2E2E33"/>
+    <text x="177" y="282" class="chipTxt">JAVASCRIPT</text>
+    <rect x="274" y="264" width="84" height="28" rx="5" fill="#141417" stroke="#2E2E33"/>
+    <text x="292" y="282" class="chipTxt">PYTHON</text>
+
+    <!-- Row 2 -->
+    <rect x="0" y="302" width="88" height="28" rx="5" fill="#141417" stroke="#DC2626"/>
+    <text x="16" y="320" class="chipTxt">VERILOG</text>
+    <rect x="98" y="302" width="76" height="28" rx="5" fill="#141417" stroke="#2E2E33"/>
+    <text x="115" y="320" class="chipTxt">YOSYS</text>
+    <rect x="184" y="302" width="96" height="28" rx="5" fill="#141417" stroke="#2E2E33"/>
+    <text x="199" y="320" class="chipTxt">OPENROAD</text>
+    <rect x="290" y="302" width="82" height="28" rx="5" fill="#141417" stroke="#2E2E33"/>
+    <text x="304" y="320" class="chipTxt">KLAYOUT</text>
+
+    <!-- Row 3 -->
+    <rect x="0" y="340" width="74" height="28" rx="5" fill="#141417" stroke="#DC2626"/>
+    <text x="17" y="358" class="chipTxt">ESP32</text>
+    <rect x="84" y="340" width="74" height="28" rx="5" fill="#141417" stroke="#2E2E33"/>
+    <text x="101" y="358" class="chipTxt">STM32</text>
+    <rect x="168" y="340" width="90" height="28" rx="5" fill="#141417" stroke="#2E2E33"/>
+    <text x="184" y="358" class="chipTxt">FIREBASE</text>
+    <rect x="268" y="340" width="74" height="28" rx="5" fill="#141417" stroke="#2E2E33"/>
+    <text x="285" y="358" class="chipTxt">UI / UX</text>
+  </g>
+
+  <!-- Vertical divider 1 -->
+  <line x1="452" y1="28" x2="452" y2="392" stroke="#262626" stroke-width="1"/>
+
+  <!-- COLUMN 2: WORK PROCESS -->
+  <g transform="translate(480, 34)">
+    <text x="0" y="18" class="secTitle">WORK PROCESS</text>
+    <line x1="0" y1="30" x2="318" y2="30" stroke="#262626" stroke-width="1"/>
+
+    <!-- Step 01 -->
+    <text x="0" y="74" class="stepNum">01</text>
+    <circle cx="48" cy="69" r="15" fill="#141417" stroke="#7F1D1D" stroke-width="1.4"/>
+    <circle cx="48" cy="69" r="4" fill="none" stroke="#EF4444" stroke-width="1.6"/>
+    <text x="76" y="64" class="stepTitle">DISCOVER</text>
+    <text x="76" y="81" class="stepDesc">Understanding goals &amp; constraints.</text>
+
+    <!-- Step 02 -->
+    <text x="0" y="138" class="stepNum">02</text>
+    <circle cx="48" cy="133" r="15" fill="#141417" stroke="#7F1D1D" stroke-width="1.4"/>
+    <rect x="43" y="128" width="10" height="10" rx="2" fill="none" stroke="#EF4444" stroke-width="1.6"/>
+    <text x="76" y="128" class="stepTitle">ARCHITECT</text>
+    <text x="76" y="145" class="stepDesc">Planning UI, RTL, or IoT structure.</text>
+
+    <!-- Step 03 -->
+    <text x="0" y="202" class="stepNum">03</text>
+    <circle cx="48" cy="197" r="15" fill="#141417" stroke="#7F1D1D" stroke-width="1.4"/>
+    <path d="M42 197 L54 197 M48 191 L48 203" stroke="#EF4444" stroke-width="1.6"/>
+    <text x="76" y="192" class="stepTitle">BUILD</text>
+    <text x="76" y="209" class="stepDesc">Writing clean code, firmware &amp; HDL.</text>
+
+    <!-- Step 04 -->
+    <text x="0" y="266" class="stepNum">04</text>
+    <circle cx="48" cy="261" r="15" fill="#141417" stroke="#7F1D1D" stroke-width="1.4"/>
+    <path d="M43 261 L47 265 L54 257" fill="none" stroke="#EF4444" stroke-width="1.8"/>
+    <text x="76" y="256" class="stepTitle">VERIFY</text>
+    <text x="76" y="273" class="stepDesc">Testing, simulating &amp; checking limits.</text>
+
+    <!-- Step 05 -->
+    <text x="0" y="330" class="stepNum">05</text>
+    <circle cx="48" cy="325" r="15" fill="#141417" stroke="#7F1D1D" stroke-width="1.4"/>
+    <path d="M43 329 L53 321 M53 321 L47 321 M53 321 L53 327" fill="none" stroke="#EF4444" stroke-width="1.6"/>
+    <text x="76" y="320" class="stepTitle">SHIP &amp; DOCUMENT</text>
+    <text x="76" y="337" class="stepDesc">Deploying live with clear README docs.</text>
+  </g>
+
+  <!-- COLUMN 3: CRIMSON QUOTE CARD -->
+  <g transform="translate(830, 0)">
+    <path d="M 0 0 L 276 0 Q 290 0 290 14 L 290 406 Q 290 420 276 420 L 0 420 Z" fill="url(#crimsonCard)"/>
+    <text x="28" y="88" class="quoteMark">“</text>
+    <text x="28" y="136" class="quoteTxt">Good engineering</text>
+    <text x="28" y="164" class="quoteTxt">is not just how</text>
+    <text x="28" y="192" class="quoteTxt">it looks, but how</text>
+    <text x="28" y="220" class="quoteTxt">reliably it works.</text>
+    <text x="28" y="276" class="sig">Prasanth</text>
+    <line x1="28" y1="292" x2="128" y2="292" stroke="#FCA5A5" stroke-width="1" opacity="0.6"/>
+    <text x="28" y="346" class="quoteFoot">LET'S BUILD</text>
+    <text x="28" y="366" class="quoteFoot">SOMETHING GREAT</text>
+    <text x="28" y="386" class="quoteFoot">TOGETHER.</text>
+    <text x="28" y="408" style="font:700 12px sans-serif; fill:#EF4444;">✦</text>
+  </g>
+</svg>

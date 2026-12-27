@@ -1,147 +1,165 @@
 <!-- ═══════════════════════════════════════════════════════════════════════
-     K. PRASANTH — COSMIC PLUM & ROSE-LAVENDER PROFILE (@prasanthkum22-PRO)
-     Palette: #0D0A14 · #19112B · #F2A8D8 · #C084FC · #7C3AED · #F5EEFA
+     K. PRASANTH — EDITORIAL PORTFOLIO PROFILE (@prasanthkum22-PRO)
+     Palette: #080808 · #141414 · #DC2626 · #EF4444 · #FFFFFF · #A3A3A3
+     Responsive: Fluid width="100%" banners + 275px/420px inline-wrapping cards
      ═══════════════════════════════════════════════════════════════════════ -->
 
 <div align="center">
 
-<!-- HERO BANNER (original K. Prasanth photo banner, full-width responsive) -->
-<a href="https://prasanth-portfoilo.netlify.app/" target="_blank" aria-label="K. Prasanth — ECE Student, Web Developer & VLSI Explorer">
-  <img src="./banner.jpg" alt="K. Prasanth — ECE Student, Web Developer & VLSI Explorer" width="100%" />
+<!-- HERO POSTER -->
+<a href="https://prasanth-portfoilo.netlify.app/" target="_blank">
+  <img src="./assets/hero-portfolio.svg" alt="K. Prasanth — Web Developer, ECE Engineer & VLSI Explorer" width="100%" />
 </a>
 
 <br /><br />
 
-<!-- TOP CONTACT BAR (wraps cleanly on mobile) -->
+<!-- TYPING SUBTITLE (Responsive SVG) -->
+<a href="https://prasanth-portfoilo.netlify.app/" aria-label="Engineering summary">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3200&pause=900&color=EF4444&center=true&vCenter=true&width=720&lines=Building+software+with+creativity+and+engineering.;Designing+digital+systems+using+Verilog+HDL.;Exploring+RTL-to-GDSII+chip+design+with+OpenROAD.;Developing+ESP32+and+STM32+IoT+applications.;Crafting+modern%2C+responsive+web+experiences." alt="Animated engineering summary" />
+</a>
+
+<br /><br />
+
+<!-- ACTION BAR: Portfolio · LinkedIn · GitHub · Email · Instagram (wraps cleanly on mobile) -->
 <a href="https://prasanth-portfoilo.netlify.app/" target="_blank">
-  <img src="https://img.shields.io/badge/Portfolio-prasanth--portfoilo.netlify.app-7C3AED?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" />
+  <img src="https://img.shields.io/badge/Portfolio-prasanth--portfoilo.netlify.app-DC2626?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" />
 </a>
 <a href="https://www.linkedin.com/in/prasanth-k-741b64381/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-prasanth--k-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/LinkedIn-prasanth--k-141414?style=for-the-badge&logo=linkedin&logoColor=EF4444" alt="LinkedIn" />
 </a>
 <a href="https://github.com/prasanthkum22-PRO" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-prasanthkum22--PRO-19112B?style=for-the-badge&logo=github&logoColor=F5EEFA" alt="GitHub" />
+  <img src="https://img.shields.io/badge/GitHub-prasanthkum22--PRO-141414?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" />
 </a>
 <a href="mailto:prasanth.kum22@gmail.com">
-  <img src="https://img.shields.io/badge/Email-prasanth.kum22%40gmail.com-C084FC?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <img src="https://img.shields.io/badge/Email-prasanth.kum22%40gmail.com-DC2626?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 <a href="https://www.instagram.com/entrepreneur_tn25/" target="_blank">
-  <img src="https://img.shields.io/badge/Instagram-entrepreneur__tn25-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  <img src="https://img.shields.io/badge/Instagram-entrepreneur__tn25-141414?style=for-the-badge&logo=instagram&logoColor=EF4444" alt="Instagram" />
 </a>
 
 <br /><br />
 
 <!-- LIVE STATUS COUNTERS -->
 <a href="https://github.com/prasanthkum22-PRO" aria-label="Profile Views">
-  <img src="https://komarev.com/ghpvc/?username=prasanthkum22-PRO&label=PROFILE%20VIEWS&color=7C3AED&style=flat-square" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=prasanthkum22-PRO&label=PROFILE%20VIEWS&color=DC2626&style=flat-square" alt="Profile Views" />
 </a>
 <a href="https://github.com/prasanthkum22-PRO?tab=followers" aria-label="Followers">
-  <img src="https://img.shields.io/github/followers/prasanthkum22-PRO?label=FOLLOWERS&labelColor=19112B&color=C084FC&style=flat-square" alt="Followers" />
+  <img src="https://img.shields.io/github/followers/prasanthkum22-PRO?label=FOLLOWERS&labelColor=141414&color=DC2626&style=flat-square" alt="Followers" />
 </a>
-<a href="mailto:prasanth.kum22@gmail.com" aria-label="Open to internships and collaborations">
-  <img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20PROJECTS%20%26%20INTERNSHIPS-D96DB4?labelColor=19112B&style=flat-square" alt="Status: Open to projects and internships" />
+<a href="mailto:prasanth.kum22@gmail.com" aria-label="Open to internships and freelance">
+  <img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20INTERNSHIPS%20%26%20FREELANCE-DC2626?labelColor=141414&style=flat-square" alt="Status: Open to internships and freelance" />
 </a>
 
 </div>
 
 <br />
 
----
+<!-- ═══════════════════════════════════════════════════════════════════════
+     SECTION 01 — SELECTED PROJECTS (3-up on Laptop, 1-up stacked on Mobile)
+     ═══════════════════════════════════════════════════════════════════════ -->
 
-## Featured Case Studies
+<div align="center">
 
-### 01 &nbsp;·&nbsp; AI Shape Classifier (`RTL → GDSII`)
-End-to-end `64→16→3` Q8 fixed-point MLP in Verilog HDL through Yosys, OpenROAD SKY130HD & KLayout GDSII.  
-![Verilog](https://img.shields.io/badge/Verilog%20HDL-7C3AED?style=flat-square) ![OpenROAD](https://img.shields.io/badge/OpenROAD-5C4C9B?style=flat-square) ![SKY130HD](https://img.shields.io/badge/SKY130HD-C084FC?style=flat-square)  
-**[Repository](https://github.com/prasanthkum22-PRO/AI-Shape-Classifier-RTL-to-GDSII)** · **[Live Docs ↗](https://prasanthkum22-pro.github.io/AI-Shape-Classifier-RTL-to-GDSII/)**
+<a href="https://github.com/prasanthkum22-PRO?tab=repositories" target="_blank">
+  <img src="./assets/projects-header.svg" alt="Selected Projects" width="100%" />
+</a>
 
-### 02 &nbsp;·&nbsp; BioSync — Fingerprint Attendance
-IoT fingerprint check-in system with ESP32, R307 sensor, Firebase RTDB & React 18 / Vite admin dashboard.  
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) ![React 18](https://img.shields.io/badge/React%2018-61DAFB?style=flat-square&logo=react&logoColor=black)  
-**[Repository](https://github.com/prasanthkum22-PRO/Fingerprint-Attendance-System)** · **[Live Demo ↗](https://fingerprintattendancesystem.vercel.app/)**
+<br /><br />
 
-### 03 &nbsp;·&nbsp; Personal Portfolio
-Responsive portfolio with dynamic projects, blog, certificates modal & guides powered by Firebase Firestore.  
-![HTML CSS JS](https://img.shields.io/badge/HTML%20%2F%20CSS%20%2F%20JS-7C3AED?style=flat-square) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)  
-**[Repository](https://github.com/prasanthkum22-PRO/PRASANTH-PROTFOLIO)** · **[Live Site ↗](https://prasanth-portfoilo.netlify.app/)**
+<a href="https://github.com/prasanthkum22-PRO/Fingerprint-Attendance-System" target="_blank">
+  <img src="./assets/project-01.svg" alt="01 BioSync Fingerprint Attendance" width="275" />
+</a>
+<a href="https://github.com/prasanthkum22-PRO/AI-Shape-Classifier-RTL-to-GDSII" target="_blank">
+  <img src="./assets/project-02.svg" alt="02 AI Shape Classifier RTL to GDSII" width="275" />
+</a>
+<a href="https://prasanth-portfoilo.netlify.app/" target="_blank">
+  <img src="./assets/project-03.svg" alt="03 Personal Portfolio" width="275" />
+</a>
 
-<details>
-<summary><b>View more projects — ESP32 Visualizer · QTRNG · Kenko AI · Desktop Pet 3D · Avenito</b></summary>
+</div>
+
 <br />
 
-- **[ESP32 Wi-Fi Movement Visualizer](https://github.com/prasanthkum22-PRO/ESP32-Wi-Fi-Human-Movement-Visualizer)** — RSSI RF disturbance detector with Tkinter room visualizer, Matplotlib chart & CSV export.
-- **[QTRNG — Quantum File Encryption](https://github.com/prasanthkum22-PRO/qtrng)** — AES-256-GCM desktop encryption with STM32 SPAD QTRNG over USB serial.
-- **[Kenko AI (MediBridge)](https://github.com/prasanthkum22-PRO/kenko-ai)** — AI telehealth hub with `faster-whisper`, Ollama LLM, medical OCR, FastAPI & React 19.
-- **[Desktop Pet 3D](https://github.com/prasanthkum22-PRO/Desktop_Pet)** — Transparent Windows 3D overlay with OpenCV GrabCut & gaze tracking.
-- **[Avenito](https://github.com/prasanthkum22-PRO/Avenito-)** — In progress.
+<details>
+<summary><b>➕ More Selected Projects — ESP32 Wi-Fi Sensing · QTRNG · Kenko AI · Desktop Pet 3D · Avenito</b></summary>
+<br />
+
+| # | Project | Summary | Stack | Links |
+| :---: | :--- | :--- | :--- | :---: |
+| `04` | **ESP32 Wi-Fi Movement Visualizer** | RSSI disturbance detector with Tkinter visualizer &amp; Matplotlib live chart. | ESP32 · Python · Matplotlib | [Repo](https://github.com/prasanthkum22-PRO/ESP32-Wi-Fi-Human-Movement-Visualizer) |
+| `05` | **QTRNG — Quantum File Encryption** | AES-256-GCM desktop encryption with STM32 SPAD QTRNG over USB serial. | Python · STM32 · AES-256 | [Repo](https://github.com/prasanthkum22-PRO/qtrng) |
+| `06` | **Kenko AI (MediBridge)** | AI telehealth hub with `faster-whisper` STT, Ollama LLM, medical OCR, FastAPI &amp; React 19. | FastAPI · React · Ollama | [Repo](https://github.com/prasanthkum22-PRO/kenko-ai) |
+| `07` | **Desktop Pet 3D** | Local Windows overlay with OpenCV GrabCut upload-to-3D pipeline &amp; 3D gaze tracking. | Python · PySide6 · OpenCV | [Repo](https://github.com/prasanthkum22-PRO/Desktop_Pet) |
+| `08` | **Avenito** | Modern web project showcase — documentation and overview in progress. | Web Dev | [Repo](https://github.com/prasanthkum22-PRO/Avenito-) |
+
+<br />
+
+<p align="center">
+  <a href="https://fingerprintattendancesystem.vercel.app/" target="_blank">
+    <img src="https://raw.githubusercontent.com/prasanthkum22-PRO/Fingerprint-Attendance-System/main/Wiring/project_architecture_flow.png" alt="BioSync Architecture Workflow" width="90%" />
+  </a>
+</p>
 
 </details>
 
 <br />
 
-<!-- TECHNICAL INTERESTS + TOOLS I USE (LIVA-inspired glass panel) -->
+<!-- ═══════════════════════════════════════════════════════════════════════
+     SECTION 02 — EDUCATION & SKILLS · WORK PROCESS · QUOTE
+     (3-up on Laptop, 1-up stacked cleanly on Mobile)
+     ═══════════════════════════════════════════════════════════════════════ -->
+
 <div align="center">
-  <img src="./assets/liva-services.svg" alt="Technical Interests: VLSI & RTL, Software Dev, Embedded & IoT, AI Hardware — Tools I Use: JS, Python, Verilog, ESP32, Firebase, OpenROAD" width="100%" />
+
+<img src="./assets/card-edu-skills.svg" alt="Education and Skills" width="275" />
+<img src="./assets/card-process.svg" alt="Work Process 01 to 05" width="275" />
+<img src="./assets/card-quote.svg" alt="Engineering Quote by K. Prasanth" width="275" />
+
 </div>
 
 <br />
 
-<!-- MY PROCESS (01 -> 05 glowing horizontal rail + portal) -->
+<!-- ═══════════════════════════════════════════════════════════════════════
+     SECTION 03 — GITHUB ACTIVITY & STATS (Crimson & Obsidian Theme)
+     ═══════════════════════════════════════════════════════════════════════ -->
+
+<details>
+<summary><b>📊 GitHub Activity &amp; Engineering Stats</b></summary>
+<br />
+
 <div align="center">
-  <img src="./assets/liva-process.svg" alt="My Process: 01 Understand, 02 Design, 03 Build, 04 Verify, 05 Document" width="100%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=prasanthkum22-PRO&show_icons=true&hide_border=true&bg_color=0A0A0A&title_color=EF4444&icon_color=DC2626&text_color=E5E5E5&ring_color=DC2626" alt="GitHub Stats" width="420" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prasanthkum22-PRO&layout=compact&hide_border=true&bg_color=0A0A0A&title_color=EF4444&text_color=E5E5E5" alt="Top Languages" width="420" />
 </div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=prasanthkum22-PRO&hide_border=true&background=0A0A0A&stroke=262626&ring=DC2626&fire=EF4444&currStreakLabel=EF4444&sideLabels=E5E5E5&dates=A3A3A3&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak" width="100%" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=prasanthkum22-PRO&bg_color=0A0A0A&color=E5E5E5&line=DC2626&point=FFFFFF&area=true&area_color=991B1B&hide_border=true" alt="Activity Graph" width="100%" />
+</div>
+
+</details>
 
 <br />
 
-<!-- EDUCATION CARDS -->
-<div align="center">
-  <img src="./assets/liva-education.svg" alt="Education: B.E. Electronics & Communication at GTEC Vellore (Present), HDCA Honors Diploma Grade A at CSC Arni (Jul 2024 – Jul 2025), and JVM Schools Arni" width="100%" />
-</div>
-
-<br />
-
----
-
-## Activity &amp; Stats
+<!-- ═══════════════════════════════════════════════════════════════════════
+     SECTION 04 — LET'S WORK TOGETHER FOOTER
+     ═══════════════════════════════════════════════════════════════════════ -->
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=prasanthkum22-PRO&show_icons=true&hide_border=true&bg_color=140E22&title_color=F2A8D8&icon_color=C084FC&text_color=F5EEFA&ring_color=F2A8D8" alt="GitHub Stats" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prasanthkum22-PRO&layout=compact&hide_border=true&bg_color=140E22&title_color=F2A8D8&text_color=F5EEFA" alt="Top Languages" width="49%" />
-</div>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=prasanthkum22-PRO&hide_border=true&background=140E22&stroke=3B2B5C&ring=F2A8D8&fire=C084FC&currStreakLabel=F2A8D8&sideLabels=F5EEFA&dates=B4A7C7&currStreakNum=F5EEFA&sideNums=F5EEFA" alt="GitHub Streak" width="100%" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=prasanthkum22-PRO&bg_color=140E22&color=F5EEFA&line=F2A8D8&point=C084FC&area=true&area_color=7C3AED&hide_border=true" alt="Activity Graph" width="100%" />
-</div>
-
-<br />
-
-<!-- CLOSING COSMIC PORTAL CTA BANNER (clickable -> email) -->
-<div align="center">
-  <a href="mailto:prasanth.kum22@gmail.com" aria-label="Let's build something meaningful together — Email prasanth.kum22@gmail.com">
-    <img src="./assets/liva-cta.jpg" alt="Have a project in mind? Let's build something meaningful together. prasanth.kum22@gmail.com — Vellore / Arni, Tamil Nadu, India" width="100%" />
-  </a>
+<a href="mailto:prasanth.kum22@gmail.com">
+  <img src="./assets/footer-cta.svg" alt="Let's Work Together — Contact K. Prasanth" width="100%" />
+</a>
 
 <br /><br />
 
-<!-- BOTTOM CONTACT BAR (wraps cleanly on mobile) -->
-<a href="https://prasanth-portfoilo.netlify.app/" target="_blank">
-  <img src="https://img.shields.io/badge/Portfolio-prasanth--portfoilo.netlify.app-7C3AED?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" />
-</a>
-<a href="https://www.linkedin.com/in/prasanth-k-741b64381/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-prasanth--k-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="https://github.com/prasanthkum22-PRO" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-prasanthkum22--PRO-19112B?style=for-the-badge&logo=github&logoColor=F5EEFA" alt="GitHub" />
-</a>
-<a href="mailto:prasanth.kum22@gmail.com">
-  <img src="https://img.shields.io/badge/Email-prasanth.kum22%40gmail.com-C084FC?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
-<a href="https://www.instagram.com/entrepreneur_tn25/" target="_blank">
-  <img src="https://img.shields.io/badge/Instagram-entrepreneur__tn25-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-</a>
+<a href="https://prasanth-portfoilo.netlify.app/" target="_blank"><b>Portfolio</b></a> &nbsp;·&nbsp;
+<a href="https://www.linkedin.com/in/prasanth-k-741b64381/" target="_blank"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+<a href="https://github.com/prasanthkum22-PRO" target="_blank"><b>GitHub</b></a> &nbsp;·&nbsp;
+<a href="mailto:prasanth.kum22@gmail.com"><b>Email</b></a> &nbsp;·&nbsp;
+<a href="https://www.instagram.com/entrepreneur_tn25/" target="_blank"><b>Instagram</b></a>
 
 </div>
