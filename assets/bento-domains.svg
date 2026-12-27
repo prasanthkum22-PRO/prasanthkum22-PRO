@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 340" width="100%" role="img" aria-label="Areas of Interest and Engineering Domains — VLSI, Software Development, Embedded IoT, AI Hardware">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#161B22"/>
+      <stop offset="100%" stop-color="#121420"/>
+    </linearGradient>
+    <linearGradient id="purpleLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <linearGradient id="cyanLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <style>
+      .kicker { font: 700 11px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #22D3EE; letter-spacing: 1.6px; }
+      .heading { font: 700 20px 'Segoe UI', system-ui, sans-serif; fill: #E6EDF3; }
+      .body { font: 400 13.5px 'Segoe UI', system-ui, sans-serif; fill: #9BA3B0; }
+      .tag { font: 600 11px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #C9D1D9; }
+      .tagAccent { font: 600 11px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #E6EDF3; }
+      .idx { font: 700 11px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #A855F7; }
+    </style>
+  </defs>
+
+  <!-- Card 1: VLSI & Digital Design -->
+  <g transform="translate(0, 0)">
+    <rect width="548" height="158" rx="14" fill="url(#cardBg)" stroke="#30363D" stroke-width="1.2"/>
+    <rect x="0" y="0" width="548" height="3" rx="1.5" fill="url(#purpleLine)"/>
+    <text x="26" y="34" class="kicker">01  /  SILICON</text>
+    <text x="488" y="34" class="idx">EXPLORING</text>
+    <text x="26" y="66" class="heading">VLSI &amp; Digital Design</text>
+    <text x="26" y="92" class="body">Digital electronics, Verilog HDL, RTL architecture, synthesis,</text>
+    <text x="26" y="112" class="body">and open-source SKY130 semiconductor physical design.</text>
+    <rect x="26" y="126" width="76" height="22" rx="6" fill="#0D1117" stroke="#7C3AED"/>
+    <text x="38" y="141" class="tagAccent">Verilog</text>
+    <rect x="110" y="126" width="60" height="22" rx="6" fill="#0D1117" stroke="#30363D"/>
+    <text x="122" y="141" class="tag">Yosys</text>
+    <rect x="178" y="126" width="84" height="22" rx="6" fill="#0D1117" stroke="#30363D"/>
+    <text x="190" y="141" class="tag">OpenROAD</text>
+    <rect x="270" y="126" width="78" height="22" rx="6" fill="#0D1117" stroke="#30363D"/>
+    <text x="282" y="141" class="tag">SKY130HD</text>
+    <rect x="356" y="126" width="74" height="22" rx="6" fill="#0D1117" stroke="#30363D"/>
+    <text x="368" y="141" class="tag">KLayout</text>
+  </g>
+
+  <!-- Card 2: Software Development -->
+  <g transform="translate(572, 0)">
+    <rect width="548" height="158" rx="14" fill="url(#cardBg)" stroke="#30363D" stroke-width="1.2"/>
+    <rect x="0" y="0" width="548" height="3" rx="1.5" fill="url(#cyanLine)"/>
+    <text x="26" y="34" class="kicker">02  /  SOFTWARE</text>
+    <text x="488" y="34" class="idx">BUILDING</text>
+    <text x="26" y="66" class="heading">Software Development</text>
+    <text x="26" y="92" class="body">Modern web applications, Android projects, and practical</text>
+    <text x="26" y="112" class="body">software focused on usability and clean architecture.</text>
+    <rect x="26" y="126" width="60" height="22" rx="6" fill="#0D1117" stroke="#22D3EE"/>
+    <text x="38" y="141" class="tagAccent">HTML5</text>
+    <rect x="94" y="126" width="52" height="22" rx="6" fill="#0D1117" stroke="#30363D"/>
+    <text x="106" y="141" class="tag">CSS3</text>
+    <rect x="154" y="126" width="90" height="22" rx="6" fill="#0D1117" stroke="#30363D"/>
+    <text x="166" y="141" class="tag">JavaScript</text>
+    <rect x="252" y="126" width="66" height="22" rx="6" fill="#0D1117" stroke="#30363D"/>
+    <text x="264" y="141" class="tag">Python</text>
+    <rect x="326" y="126" width="76" height="22" rx="6" fill="#0D1117" stroke="#30363D"/>
+    <text x="338" y="141" class="tag">Firebase</text>
+    <rect x="410" y="126" width="60" height="22" rx="6" fill="#0D1117" stroke="#30363D"/>
+    <text x="422" y="141" class="tag">MySQL</text>
+  </g>
+
+  <!-- Card 3: Embedded Systems & IoT -->
+  <g transform="translate(0, 180)">
+    <rect width="548" height="158" rx="14" fill="url(#cardBg)" stroke="#30363D" stroke-width="1.2"/>
+    <rect x="0" y="0" width="548" height="3" rx="1.5" fill="url(#cyanLine)"/>
+    <text x="26" y="34" class="kicker">03  /  HARDWARE</text>
+    <text x="488" y="34" class="idx">BUILDING</text>
+    <text x="26" y="66" class="heading">Embedded Systems &amp; IoT</text>
+    <text x="26" y="92" class="body">Experimenting with ESP32, STM32, biometric sensors,</text>
+    <text x="26" y="112" class="body">wireless communication, and real-time connected dashboards.</text>
+    <rect x="26" y="126" width="62" height="22" rx="6" fill="#0D1117" stroke="#22D3EE"/>
+    <text x="38" y="141" class="tagAccent">ESP32</text>
+    <rect x="96" y="126" width="62" height="22" rx="6" fill="#0D1117" stroke="#30363D"/>
+    <text x="108" y="141" class="tag">STM32</text>
+    <rect x="166" y="126" width="76" height="22" rx="6" fill="#0D1117" stroke="#30363D"/>
+    <text x="178" y="141" class="tag">Sensors</text>
+    <rect x="250" y="126" width="90" height="22" rx="6" fill="#0D1117" stroke="#30363D"/>
+    <text x="262" y="141" class="tag">Wi-Fi / UART</text>
+    <rect x="348" y="126" width="70" height="22" rx="6" fill="#0D1117" stroke="#30363D"/>
+    <text x="360" y="141" class="tag">Arduino</text>
+  </g>
+
+  <!-- Card 4: AI & Hardware Acceleration -->
+  <g transform="translate(572, 180)">
+    <rect width="548" height="158" rx="14" fill="url(#cardBg)" stroke="#30363D" stroke-width="1.2"/>
+    <rect x="0" y="0" width="548" height="3" rx="1.5" fill="url(#purpleLine)"/>
+    <text x="26" y="34" class="kicker">04  /  INTELLIGENCE</text>
+    <text x="488" y="34" class="idx">LEARNING</text>
+    <text x="26" y="66" class="heading">AI &amp; Hardware Acceleration</text>
+    <text x="26" y="92" class="body">Learning how machine learning concepts can be implemented</text>
+    <text x="26" y="112" class="body">in digital hardware and resource-efficient systems.</text>
+    <rect x="26" y="126" width="84" height="22" rx="6" fill="#0D1117" stroke="#A855F7"/>
+    <text x="38" y="141" class="tagAccent">Q8 Fixed</text>
+    <rect x="118" y="126" width="82" height="22" rx="6" fill="#0D1117" stroke="#30363D"/>
+    <text x="130" y="141" class="tag">MLP / AI</text>
+    <rect x="208" y="126" width="70" height="22" rx="6" fill="#0D1117" stroke="#30363D"/>
+    <text x="220" y="141" class="tag">FastAPI</text>
+    <rect x="286" y="126" width="66" height="22" rx="6" fill="#0D1117" stroke="#30363D"/>
+    <text x="298" y="141" class="tag">OpenCV</text>
+    <rect x="360" y="126" width="60" height="22" rx="6" fill="#0D1117" stroke="#30363D"/>
+    <text x="372" y="141" class="tag">UI/UX</text>
+  </g>
+</svg>
