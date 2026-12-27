@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 132" width="100%" role="img" aria-label="Education timeline for K. Prasanth">
+  <defs>
+    <linearGradient id="rail" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3AED"/>
+      <stop offset="50%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+    <style>
+      .yr { font: 700 10.5px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #22D3EE; letter-spacing: 1px; }
+      .t { font: 700 14px 'Segoe UI', system-ui, sans-serif; fill: #E6EDF3; }
+      .s { font: 400 11.5px 'Segoe UI', system-ui, sans-serif; fill: #9BA3B0; }
+    </style>
+  </defs>
+  <rect width="1120" height="132" rx="14" fill="#161B22" stroke="#30363D" stroke-width="1.2"/>
+  <line x1="90" y1="38" x2="1030" y2="38" stroke="url(#rail)" stroke-width="2.5"/>
+
+  <!-- Node 1 -->
+  <circle cx="140" cy="38" r="8" fill="#0D1117" stroke="#7C3AED" stroke-width="3"/>
+  <text x="56" y="68" class="yr">SCHOOL</text>
+  <text x="56" y="90" class="t">JVM Schools, Arni</text>
+  <text x="56" y="109" class="s">Completed School Education</text>
+
+  <!-- Node 2 -->
+  <circle cx="560" cy="38" r="8" fill="#0D1117" stroke="#A855F7" stroke-width="3"/>
+  <text x="415" y="68" class="yr">JUL 2024 – JUL 2025</text>
+  <text x="415" y="90" class="t">HDCA Honors Diploma</text>
+  <text x="415" y="109" class="s">CSC Arni • Grade A in all 10 subjects</text>
+
+  <!-- Node 3 -->
+  <circle cx="960" cy="38" r="8" fill="#22D3EE" stroke="#0D1117" stroke-width="3"/>
+  <text x="780" y="68" class="yr">PRESENT</text>
+  <text x="780" y="90" class="t">B.E. Electronics &amp; Comm.</text>
+  <text x="780" y="109" class="s">GTEC Engineering College, Vellore</text>
+</svg>
