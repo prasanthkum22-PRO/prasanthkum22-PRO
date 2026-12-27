@@ -18,19 +18,23 @@
 
 <!-- ACTION BAR -->
 <a href="https://prasanth-portfoilo.netlify.app/" target="_blank">
-  <img src="https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" />
+  <img src="https://img.shields.io/badge/Portfolio-prasanth--portfoilo.netlify.app-7C3AED?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" />
 </a>
 &nbsp;
 <a href="https://www.linkedin.com/in/prasanth-k-741b64381/" target="_blank">
-  <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/LinkedIn-prasanth--k-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+&nbsp;
+<a href="https://github.com/prasanthkum22-PRO" target="_blank">
+  <img src="https://img.shields.io/badge/GitHub-prasanthkum22--PRO-161B22?style=for-the-badge&logo=github&logoColor=E6EDF3" alt="GitHub" />
 </a>
 &nbsp;
 <a href="mailto:prasanth.kum22@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-A855F7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <img src="https://img.shields.io/badge/Email-prasanth.kum22%40gmail.com-A855F7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 &nbsp;
 <a href="https://www.instagram.com/entrepreneur_tn25/" target="_blank">
-  <img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  <img src="https://img.shields.io/badge/Instagram-entrepreneur__tn25-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
 </a>
 
 <br /><br />
