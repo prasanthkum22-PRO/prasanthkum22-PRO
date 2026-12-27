@@ -16,7 +16,7 @@
 
 <!-- TYPING SUBTITLE -->
 <a href="https://prasanth-portfoilo.netlify.app/" aria-label="Engineering summary">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3200&pause=900&color=EF4444&center=true&vCenter=true&width=720&lines=Building+software+with+creativity+and+engineering.;Designing+digital+systems+using+Verilog+HDL.;Exploring+RTL-to-GDSII+chip+design+with+OpenROAD.;Developing+ESP32+and+STM32+IoT+applications.;Crafting+modern%2C+responsive+web+experiences." alt="Animated engineering summary" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3200&pause=900&color=EF4444&center=true&vCenter=true&width=720&lines=Building+software+with+creativity+and+engineering.;Designing+digital+systems+using+Verilog+HDL.;Exploring+RTL-to-GDSII+chip+design+with+OpenROAD.;Developing+ESP32+and+STM32+IoT+applications.;Crafting+modern%2C+responsive+web+experiences." alt="Animated engineering summary" width="100%" />
 </a>
 
 <br /><br />
@@ -56,7 +56,7 @@
 <br />
 
 <!-- ═══════════════════════════════════════════════════════════════════════
-     SECTION 01 — SELECTED PROJECTS (3-up on Laptop, 1-up stacked on Mobile)
+     SECTION 01 — SELECTED PROJECTS (2-up on Laptop, Full-width on Mobile)
      ═══════════════════════════════════════════════════════════════════════ -->
 
 <div align="center">
@@ -68,13 +68,13 @@
 <br /><br />
 
 <a href="https://github.com/prasanthkum22-PRO/Fingerprint-Attendance-System" target="_blank">
-  <img src="./assets/proj-01.jpg" alt="01 BioSync Attendance — ESP32, Firebase & React" width="275" />
+  <img src="./assets/proj-01.jpg" alt="01 BioSync Attendance — ESP32, Firebase & React" width="420" />
 </a>
 <a href="https://github.com/prasanthkum22-PRO/AI-Shape-Classifier-RTL-to-GDSII" target="_blank">
-  <img src="./assets/proj-02.jpg" alt="02 AI Shape Classifier — RTL-to-GDSII Hardware" width="275" />
+  <img src="./assets/proj-02.jpg" alt="02 AI Shape Classifier — RTL-to-GDSII Hardware" width="420" />
 </a>
 <a href="https://prasanth-portfoilo.netlify.app/" target="_blank">
-  <img src="./assets/project-03.svg" alt="03 Personal Portfolio — HTML, JS & Firebase CMS" width="275" />
+  <img src="./assets/project-03.svg" alt="03 Personal Portfolio — HTML, JS & Firebase CMS" width="420" />
 </a>
 
 </div>
@@ -97,7 +97,7 @@
 
 <p align="center">
   <a href="https://fingerprintattendancesystem.vercel.app/" target="_blank">
-    <img src="https://raw.githubusercontent.com/prasanthkum22-PRO/Fingerprint-Attendance-System/main/Wiring/project_architecture_flow.png" alt="BioSync Architecture Workflow" width="90%" />
+    <img src="https://raw.githubusercontent.com/prasanthkum22-PRO/Fingerprint-Attendance-System/main/Wiring/project_architecture_flow.png" alt="BioSync Architecture Workflow" width="100%" />
   </a>
 </p>
 
@@ -107,14 +107,14 @@
 
 <!-- ═══════════════════════════════════════════════════════════════════════
      SECTION 02 — EDUCATION & SKILLS · WORK PROCESS · QUOTE
-     (All exact 4:5 ratio — 3-up aligned on Laptop, 1-up stacked on Mobile)
+     (Exact 4:5 ratio — 2-up on Laptop, Full-width edge-to-edge on Mobile)
      ═══════════════════════════════════════════════════════════════════════ -->
 
 <div align="center">
 
-<img src="./assets/card-edu-skills.svg" alt="Education and Skills" width="275" />
-<img src="./assets/card-process.svg" alt="Work Process 01 to 05" width="275" />
-<img src="./assets/card-quote.jpg" alt="Good engineering is not just how it looks, but how it works — Prasanth" width="275" />
+<img src="./assets/card-edu-skills.svg" alt="Education and Skills" width="420" />
+<img src="./assets/card-process.svg" alt="Work Process 01 to 05" width="420" />
+<img src="./assets/card-quote.jpg" alt="Good engineering is not just how it looks, but how it works — Prasanth" width="420" />
 
 </div>
 
