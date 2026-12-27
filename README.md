@@ -1,6 +1,6 @@
-<!-- Banner Header (Matches Portfolio Purple Theme: #7c3aed → #a855f7) -->
+<!-- Custom Profile Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:9333ea,100:a855f7&height=220&section=header&text=K.%20Prasanth&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=ECE%20Student%20%7C%20Web%20Developer%20%7C%20VLSI%20%26%20IoT%20Explorer&descSize=19&descAlignY=60&animation=fadeIn" alt="K. Prasanth Banner" width="100%" />
+  <img src="./banner.jpg" alt="K. Prasanth — ECE Student | Web Developer | VLSI & IoT Explorer" width="100%" />
 </p>
 
 <!-- Dynamic Typing Subtitle -->
