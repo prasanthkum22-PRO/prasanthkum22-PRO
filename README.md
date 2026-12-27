@@ -54,8 +54,14 @@
 
 ## `01` &nbsp;About Me
 
-**K. Prasanth** — B.E. ECE student at **GTEC Engineering College, Vellore** & freelance **Web Developer / UI Designer**.  
-Building at the intersection of software and hardware: modern web apps, **ESP32/STM32 IoT**, and **Verilog / VLSI** design.
+**K. Prasanth** — B.E. Electronics & Communication Engineering student at **GTEC Engineering College, Vellore** & freelance **Web Developer / UI Designer** (`2026 — Present`).
+
+I build at the intersection of **software and hardware** — creating responsive web applications, prototyping **ESP32 / STM32 IoT systems**, and exploring **digital design with Verilog HDL** using open-source VLSI tools (`Icarus Verilog`, `Yosys`, `OpenROAD`, `KLayout`).
+
+- **Focus:** Clean UI/UX, practical full-stack apps & reproducible hardware documentation.
+- **Built:** BioSync attendance, ESP32 Wi-Fi sensing, QTRNG encryption, Kenko AI & RTL-to-GDSII shape classifier.
+- **Credentials:** HDCA Honors Diploma — **Grade A (Excellent)** across all 10 subjects.
+- **Currently Open To:** Internships, freelance projects & engineering collaborations.
 
 <br />
 
