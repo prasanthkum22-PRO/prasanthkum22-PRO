@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 56" width="100%" role="img" aria-label="Selected Projects Header">
-  <rect width="1000" height="56" rx="8" fill="#0A0A0A"/>
+  <rect width="1000" height="56" fill="#0A0A0A"/>
   <line x1="0" y1="55" x2="1000" y2="55" stroke="#262626" stroke-width="1.5"/>
   <circle cx="14" cy="28" r="5" fill="#DC2626"/>
   <text x="30" y="34" fill="#FFFFFF" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="22" font-weight="800" letter-spacing="2">SELECTED PROJECTS</text>

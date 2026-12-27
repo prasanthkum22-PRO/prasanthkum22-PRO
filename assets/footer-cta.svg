@@ -22,9 +22,9 @@
     </clipPath>
   </defs>
 
-  <rect width="1200" height="350" rx="14" fill="url(#fBg)"/>
-  <rect width="1200" height="350" rx="14" fill="url(#fGlow)"/>
-  <rect x="0.75" y="0.75" width="1198.5" height="348.5" rx="13.5" fill="none" stroke="#242424" stroke-width="1.5"/>
+  <rect width="1200" height="350" fill="url(#fBg)"/>
+  <rect width="1200" height="350" fill="url(#fGlow)"/>
+  <rect x="0.5" y="0.5" width="1199" height="349" fill="none" stroke="#242424" stroke-width="1"/>
 
   <!-- Left Column: CTA -->
   <text x="48" y="88" fill="#FFFFFF" font-family="'Impact', 'Arial Narrow', 'Segoe UI Black', sans-serif" font-size="56" font-weight="900" letter-spacing="1.5">LET'S WORK</text>
