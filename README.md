@@ -5,7 +5,10 @@
      ═══════════════════════════════════════════════════════════════════════ -->
 
 <div align="center">
-<a href="https://prasanth-portfoilo.netlify.app/" target="_blank"><img src="./assets/hero-poster.jpg" alt="K. Prasanth — Web Developer, ECE Engineer & VLSI Explorer" width="100%" /></a><a href="https://prasanth-portfoilo.netlify.app/" aria-label="Engineering summary"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3200&pause=900&color=EF4444&center=true&vCenter=true&width=720&lines=Building+software+with+creativity+and+engineering.;Designing+digital+systems+using+Verilog+HDL.;Exploring+RTL-to-GDSII+chip+design+with+OpenROAD.;Developing+ESP32+and+STM32+IoT+applications.;Crafting+modern%2C+responsive+web+experiences." alt="Animated engineering summary" width="100%" /></a>
+<a href="https://prasanth-portfoilo.netlify.app/" target="_blank"><img src="./assets/hero-poster.jpg" alt="K. Prasanth — Web Developer, ECE Engineer & VLSI Explorer" width="100%" /></a>
+<br />
+<a href="https://prasanth-portfoilo.netlify.app/" aria-label="Engineering summary"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3200&pause=900&color=EF4444&center=true&vCenter=true&width=720&lines=Building+software+with+creativity+and+engineering.;Designing+digital+systems+using+Verilog+HDL.;Exploring+RTL-to-GDSII+chip+design+with+OpenROAD.;Developing+ESP32+and+STM32+IoT+applications.;Crafting+modern%2C+responsive+web+experiences." alt="Animated engineering summary" width="100%" /></a>
+<br />
 <a href="https://prasanth-portfoilo.netlify.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-prasanth--portfoilo.netlify.app-DC2626?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/prasanth-k-741b64381/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-prasanth--k-141414?style=for-the-badge&logo=linkedin&logoColor=EF4444" alt="LinkedIn" /></a>
 <a href="https://github.com/prasanthkum22-PRO" target="_blank"><img src="https://img.shields.io/badge/GitHub-prasanthkum22--PRO-141414?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" /></a>
@@ -15,7 +18,22 @@
 <a href="https://github.com/prasanthkum22-PRO" aria-label="Profile Views"><img src="https://komarev.com/ghpvc/?username=prasanthkum22-PRO&label=PROFILE%20VIEWS&color=DC2626&style=flat-square" alt="Profile Views" /></a>
 <a href="https://github.com/prasanthkum22-PRO?tab=followers" aria-label="Followers"><img src="https://img.shields.io/github/followers/prasanthkum22-PRO?label=FOLLOWERS&labelColor=141414&color=DC2626&style=flat-square" alt="Followers" /></a>
 <a href="mailto:prasanth.kum22@gmail.com" aria-label="Open to internships and freelance"><img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20INTERNSHIPS%20%26%20FREELANCE-DC2626?labelColor=141414&style=flat-square" alt="Status: Open to internships and freelance" /></a>
-<a href="https://github.com/prasanthkum22-PRO?tab=repositories" target="_blank"><img src="./assets/projects-header.svg" alt="Selected Projects" width="100%" /></a><a href="https://github.com/prasanthkum22-PRO/AI-Shape-Classifier-RTL-to-GDSII" target="_blank"><img src="./assets/project-01-gdsii.svg" alt="01 AI Shape Classifier — Real KLayout GDSII Layout" width="100%" /></a><a href="https://github.com/prasanthkum22-PRO/Fingerprint-Attendance-System" target="_blank"><img src="./assets/proj-02-biosync.jpg" alt="02 BioSync Attendance — ESP32, Firebase & React" width="100%" /></a><a href="https://prasanth-portfoilo.netlify.app/" target="_blank"><img src="./assets/project-03.svg" alt="03 Personal Portfolio — HTML, JS & Firebase CMS" width="100%" /></a><img src="./assets/card-edu-skills.svg" alt="Education and Skills" width="100%" /><img src="./assets/card-process.svg" alt="Work Process 01 to 05" width="100%" /><img src="./assets/card-quote.jpg" alt="Good engineering is not just how it looks, but how it works — Prasanth" width="100%" /><a href="mailto:prasanth.kum22@gmail.com"><img src="./assets/footer-cta.svg" alt="Let's Work Together — Contact K. Prasanth" width="100%" /></a>
+<br />
+<a href="https://github.com/prasanthkum22-PRO?tab=repositories" target="_blank"><img src="./assets/projects-header.svg" alt="Selected Projects" width="100%" /></a>
+<br />
+<a href="https://github.com/prasanthkum22-PRO/AI-Shape-Classifier-RTL-to-GDSII" target="_blank"><img src="./assets/project-01-gdsii.svg" alt="01 AI Shape Classifier — Real KLayout GDSII Layout" width="100%" /></a>
+<br />
+<a href="https://github.com/prasanthkum22-PRO/Fingerprint-Attendance-System" target="_blank"><img src="./assets/proj-02-biosync.jpg" alt="02 BioSync Attendance — ESP32, Firebase & React" width="100%" /></a>
+<br />
+<a href="https://prasanth-portfoilo.netlify.app/" target="_blank"><img src="./assets/project-03.svg" alt="03 Personal Portfolio — HTML, JS & Firebase CMS" width="100%" /></a>
+<br />
+<img src="./assets/card-edu-skills.svg" alt="Education and Skills" width="100%" />
+<br />
+<img src="./assets/card-process.svg" alt="Work Process 01 to 05" width="100%" />
+<br />
+<img src="./assets/card-quote.jpg" alt="Good engineering is not just how it looks, but how it works — Prasanth" width="100%" />
+<br />
+<a href="mailto:prasanth.kum22@gmail.com"><img src="./assets/footer-cta.svg" alt="Let's Work Together — Contact K. Prasanth" width="100%" /></a>
 </div>
 
 <details>
@@ -35,7 +53,13 @@
 <details>
 <summary><b>📊 GitHub Activity &amp; Engineering Stats</b></summary>
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=prasanthkum22-PRO&show_icons=true&hide_border=true&bg_color=0A0A0A&title_color=EF4444&icon_color=DC2626&text_color=E5E5E5&ring_color=DC2626" alt="GitHub Stats" width="100%" /><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prasanthkum22-PRO&layout=compact&hide_border=true&bg_color=0A0A0A&title_color=EF4444&text_color=E5E5E5" alt="Top Languages" width="100%" /><img src="https://streak-stats.demolab.com?user=prasanthkum22-PRO&hide_border=true&background=0A0A0A&stroke=262626&ring=DC2626&fire=EF4444&currStreakLabel=EF4444&sideLabels=E5E5E5&dates=A3A3A3&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak" width="100%" /><img src="https://github-readme-activity-graph.vercel.app/graph?username=prasanthkum22-PRO&bg_color=0A0A0A&color=E5E5E5&line=DC2626&point=FFFFFF&area=true&area_color=991B1B&hide_border=true" alt="Activity Graph" width="100%" />
+<img src="https://github-readme-stats.vercel.app/api?username=prasanthkum22-PRO&show_icons=true&hide_border=true&bg_color=0A0A0A&title_color=EF4444&icon_color=DC2626&text_color=E5E5E5&ring_color=DC2626" alt="GitHub Stats" width="100%" />
+<br />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prasanthkum22-PRO&layout=compact&hide_border=true&bg_color=0A0A0A&title_color=EF4444&text_color=E5E5E5" alt="Top Languages" width="100%" />
+<br />
+<img src="https://streak-stats.demolab.com?user=prasanthkum22-PRO&hide_border=true&background=0A0A0A&stroke=262626&ring=DC2626&fire=EF4444&currStreakLabel=EF4444&sideLabels=E5E5E5&dates=A3A3A3&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak" width="100%" />
+<br />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=prasanthkum22-PRO&bg_color=0A0A0A&color=E5E5E5&line=DC2626&point=FFFFFF&area=true&area_color=991B1B&hide_border=true" alt="Activity Graph" width="100%" />
 </div>
 </details>
 
