@@ -5,9 +5,9 @@
 
 <div align="center">
 
-<!-- HERO BANNER (full-width responsive on mobile & laptop) -->
-<a href="https://prasanth-portfoilo.netlify.app/" target="_blank" aria-label="K. Prasanth — I build systems that feel like the future">
-  <img src="./assets/liva-hero.jpg" alt="K. Prasanth — I build systems that feel like the future. ECE Student, Web Developer & VLSI Explorer at GTEC Vellore" width="100%" />
+<!-- HERO BANNER (original K. Prasanth photo banner, full-width responsive) -->
+<a href="https://prasanth-portfoilo.netlify.app/" target="_blank" aria-label="K. Prasanth — ECE Student, Web Developer & VLSI Explorer">
+  <img src="./banner.jpg" alt="K. Prasanth — ECE Student, Web Developer & VLSI Explorer" width="100%" />
 </a>
 
 <br /><br />
