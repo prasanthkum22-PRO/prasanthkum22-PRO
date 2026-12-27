@@ -51,16 +51,40 @@
 </div>
 
 <br />
+
 ---
 
 ## `01` &nbsp;About Me
 
-I'm **K. Prasanth**, an **Electronics & Communication Engineering student** at GTEC Engineering College, Vellore, and a freelance **Web Developer & UI Designer**. I enjoy exploring the connection between software and hardware — building modern web applications, experimenting with ESP32/STM32 IoT systems, and learning digital design with Verilog HDL and open-source VLSI tools.
+I'm **K. Prasanth**, a **B.E. Electronics & Communication Engineering** student at **GTEC Engineering College, Vellore**, and a freelance **Web Developer & UI Designer** (`2026 — Present`).
+
+I enjoy working at the intersection of **software and hardware engineering** — designing modern, responsive web applications while also exploring **embedded systems (ESP32 / STM32)**, **IoT dashboards**, and **digital design with Verilog HDL** using open-source VLSI tools (`Icarus Verilog`, `Yosys`, `OpenROAD`, and `KLayout`).
+
+- **Strengths:** Clean, mobile-first UI design, practical Firebase-backed web apps, and reproducible project documentation.
+- **Hands-on Experience:** Built real-time IoT attendance systems (**BioSync**), Wi-Fi RSSI sensing experiments, STM32-based encryption tools (**QTRNG**), AI web apps (**Kenko AI**), and an educational **RTL-to-GDSII** shape classifier flow.
+- **Foundation:** Completed an **Honours Diploma in Computer Application (HDCA)** with **Grade A (Excellent)** across all 10 subjects.
+- **Goal:** Continuously sharpen my skills in software engineering, embedded development, and semiconductor digital design — and collaborate on meaningful projects or internships.
 
 <br />
+
 ---
 
-## `02` &nbsp;Selected Projects
+## `02` &nbsp;Technical Interests
+
+My interests lie in exploring the connection between software and hardware engineering.
+
+| Domain | Focus Areas &amp; Details |
+| :--- | :--- |
+| **VLSI &amp; Digital Design** | Digital electronics, Verilog HDL, RTL architecture, testbench simulation, synthesis (Yosys), and open-source SKY130 physical design (OpenROAD &amp; KLayout). |
+| **Software Development** | Modern responsive web applications, Android projects, Firebase-backed platforms, and practical software solutions focused on usability and clean architecture. |
+| **Embedded Systems &amp; IoT** | Prototyping with ESP32 and STM32 microcontrollers, biometric &amp; analog sensors, Wi-Fi / UART wireless communication, and real-time connected dashboards. |
+| **AI &amp; Hardware Acceleration** | Learning how machine learning concepts (such as fixed-point neural networks) can be implemented in digital hardware and resource-efficient systems. |
+
+<br />
+
+---
+
+## `03` &nbsp;Selected Projects
 
 <table width="100%">
   <tr>
@@ -128,18 +152,22 @@ I'm **K. Prasanth**, an **Electronics & Communication Engineering student** at G
 </details>
 
 <br />
+
 ---
 
-## `03` &nbsp;Education
+## `04` &nbsp;Education
 
-<div align="center">
-  <img src="./assets/edu-timeline.svg" alt="Education timeline: JVM Schools Arni, HDCA Honors Diploma Grade A at CSC Arni (Jul 2024 – Jul 2025), and B.E. ECE at GTEC Engineering College Vellore (Present)" width="100%" />
-</div>
+| Period | Qualification | Institution | Highlights |
+| :---: | :--- | :--- | :--- |
+| **Present** | **B.E. — Electronics &amp; Communication Engineering** | **GTEC Engineering College, Vellore** | Digital electronics, embedded systems, IoT prototyping &amp; VLSI/RTL exploration. |
+| **Jul 2024 – Jul 2025** | **Honours Diploma in Computer Application (HDCA)** | **CSC Computer Software College, Arni** | **Overall Grade: A (Excellent)** in all 10 subjects — HTML5 &amp; CSS3, MySQL, C, C++, Python, MS-Office &amp; Digital Marketing. |
+| **Completed** | **School Education** | **JVM Schools, Arni** | Completed higher secondary schooling. |
 
 <br />
+
 ---
 
-## `04` &nbsp;Activity &amp; Stats
+## `05` &nbsp;Activity &amp; Stats
 
 <div align="center">
   <img height="168em" src="https://github-readme-stats.vercel.app/api?username=prasanthkum22-PRO&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=22D3EE&text_color=E6EDF3&ring_color=7C3AED" alt="GitHub Stats" />
