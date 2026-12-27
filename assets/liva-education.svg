@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 185" width="100%" role="img" aria-label="Education Milestones: B.E. ECE at GTEC Vellore, HDCA Honors Diploma Grade A at CSC Arni, and JVM Schools Arni">
+  <defs>
+    <linearGradient id="cardG" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#211738"/>
+      <stop offset="100%" stop-color="#140E22"/>
+    </linearGradient>
+    <style>
+      .yr { font: 700 10.5px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #F2A8D8; letter-spacing: 1.4px; }
+      .t { font: 700 16px 'Segoe UI', system-ui, sans-serif; fill: #F5EEFA; }
+      .inst { font: 500 12.5px 'Segoe UI', system-ui, sans-serif; fill: #D9A6D4; }
+      .desc { font: 400 11.5px 'Segoe UI', system-ui, sans-serif; fill: #B4A7C7; }
+    </style>
+  </defs>
+
+  <!-- Card 1 -->
+  <g transform="translate(0, 6)">
+    <rect width="356" height="170" rx="18" fill="url(#cardG)" stroke="#F2A8D8" stroke-opacity="0.28" stroke-width="1.2"/>
+    <text x="26" y="38" class="yr">PRESENT  •  UNDERGRADUATE</text>
+    <text x="26" y="72" class="t">B.E. Electronics &amp; Comm.</text>
+    <text x="26" y="96" class="inst">GTEC Engineering College, Vellore</text>
+    <line x1="26" y1="112" x2="330" y2="112" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <text x="26" y="136" class="desc">Digital electronics, embedded IoT,</text>
+    <text x="26" y="153" class="desc">and Verilog / VLSI exploration.</text>
+  </g>
+
+  <!-- Card 2 -->
+  <g transform="translate(382, 6)">
+    <rect width="356" height="170" rx="18" fill="url(#cardG)" stroke="#C084FC" stroke-opacity="0.38" stroke-width="1.2"/>
+    <text x="26" y="38" class="yr">JUL 2024 – JUL 2025  •  GRADE A</text>
+    <text x="26" y="72" class="t">HDCA Honors Diploma</text>
+    <text x="26" y="96" class="inst">CSC Computer Software College, Arni</text>
+    <line x1="26" y1="112" x2="330" y2="112" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <text x="26" y="136" class="desc">Grade A (Excellent) across all 10 subjects:</text>
+    <text x="26" y="153" class="desc">HTML, CSS, Python, C, C++, MySQL &amp; more.</text>
+  </g>
+
+  <!-- Card 3 -->
+  <g transform="translate(764, 6)">
+    <rect width="356" height="170" rx="18" fill="url(#cardG)" stroke="#F2A8D8" stroke-opacity="0.28" stroke-width="1.2"/>
+    <text x="26" y="38" class="yr">COMPLETED  •  SCHOOLING</text>
+    <text x="26" y="72" class="t">School Education</text>
+    <text x="26" y="96" class="inst">JVM Schools, Arni</text>
+    <line x1="26" y1="112" x2="330" y2="112" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <text x="26" y="136" class="desc">Completed higher secondary schooling</text>
+    <text x="26" y="153" class="desc">with a strong foundation in science &amp; tech.</text>
+  </g>
+</svg>
