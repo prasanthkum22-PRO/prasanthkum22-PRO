@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 180" width="100%" role="img" aria-label="AI Shape Classifier RTL-to-GDSII Design Flow">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#141326"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3AED"/>
+      <stop offset="50%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#A855F7"/>
+    </marker>
+    <style>
+      .label { font: 700 11px 'Segoe UI', system-ui, sans-serif; fill: #A855F7; letter-spacing: 1.5px; }
+      .title { font: 700 12.5px 'Segoe UI', system-ui, sans-serif; fill: #E6EDF3; }
+      .sub { font: 400 10px 'Segoe UI', system-ui, sans-serif; fill: #8B949E; }
+      .num { font: 700 9.5px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #22D3EE; }
+    </style>
+  </defs>
+
+  <rect width="1120" height="180" rx="14" fill="url(#bg)" stroke="#30363D" stroke-width="1.2"/>
+  <rect x="0" y="0" width="1120" height="3" rx="1.5" fill="url(#accent)"/>
+  <text x="28" y="32" class="label">RTL-TO-GDSII FLOW  •  AI SHAPE CLASSIFIER (64 → 16 → 3 Q8 MLP)  •  SKY130HD</text>
+
+  <!-- Step 1 -->
+  <g transform="translate(24, 54)">
+    <rect width="132" height="96" rx="10" fill="#161B22" stroke="#30363D"/>
+    <text x="14" y="22" class="num">01 / MODEL</text>
+    <text x="14" y="48" class="title">Python / NumPy</text>
+    <text x="14" y="66" class="sub">8×8 shapes → 64-16-3</text>
+    <text x="14" y="81" class="sub">Q8 fixed-point .mem</text>
+  </g>
+  <line x1="158" y1="102" x2="179" y2="102" stroke="#A855F7" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+  <!-- Step 2 -->
+  <g transform="translate(182, 54)">
+    <rect width="132" height="96" rx="10" fill="#161B22" stroke="#30363D"/>
+    <text x="14" y="22" class="num">02 / RTL</text>
+    <text x="14" y="48" class="title">Verilog HDL</text>
+    <text x="14" y="66" class="sub">v1 Combinational</text>
+    <text x="14" y="81" class="sub">v2 Sequential FSM</text>
+  </g>
+  <line x1="316" y1="102" x2="337" y2="102" stroke="#A855F7" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+  <!-- Step 3 -->
+  <g transform="translate(340, 54)">
+    <rect width="132" height="96" rx="10" fill="#161B22" stroke="#30363D"/>
+    <text x="14" y="22" class="num">03 / SIM</text>
+    <text x="14" y="48" class="title">Icarus Verilog</text>
+    <text x="14" y="66" class="sub">iverilog / vvp</text>
+    <text x="14" y="81" class="sub">3 shape test vectors</text>
+  </g>
+  <line x1="474" y1="102" x2="495" y2="102" stroke="#A855F7" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+  <!-- Step 4 -->
+  <g transform="translate(498, 54)">
+    <rect width="132" height="96" rx="10" fill="#161B22" stroke="#30363D"/>
+    <text x="14" y="22" class="num">04 / SYNTH</text>
+    <text x="14" y="48" class="title">Yosys</text>
+    <text x="14" y="66" class="sub">51,154 wires (v1)</text>
+    <text x="14" y="81" class="sub">156,699 generic cells</text>
+  </g>
+  <line x1="632" y1="102" x2="653" y2="102" stroke="#A855F7" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+  <!-- Step 5 -->
+  <g transform="translate(656, 54)">
+    <rect width="132" height="96" rx="10" fill="#161B22" stroke="#7C3AED"/>
+    <text x="14" y="22" class="num">05 / P&amp;R</text>
+    <text x="14" y="48" class="title">OpenROAD</text>
+    <text x="14" y="66" class="sub">SKY130HD • 38% util</text>
+    <text x="14" y="81" class="sub">10 ns clock SDC</text>
+  </g>
+  <line x1="790" y1="102" x2="811" y2="102" stroke="#A855F7" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+  <!-- Step 6 -->
+  <g transform="translate(814, 54)">
+    <rect width="132" height="96" rx="10" fill="#161B22" stroke="#30363D"/>
+    <text x="14" y="22" class="num">06 / SIGN-OFF*</text>
+    <text x="14" y="48" class="title">KLayout 0.30</text>
+    <text x="14" y="66" class="sub">LVS matched</text>
+    <text x="14" y="81" class="sub">BEOL/OFFGRID DRC 0</text>
+  </g>
+  <line x1="948" y1="102" x2="969" y2="102" stroke="#22D3EE" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+  <!-- Step 7 -->
+  <g transform="translate(972, 54)">
+    <rect width="124" height="96" rx="10" fill="#1A1530" stroke="#22D3EE" stroke-width="1.4"/>
+    <text x="14" y="22" class="num">07 / OUTPUT</text>
+    <text x="14" y="48" class="title">final_layout.gds</text>
+    <text x="14" y="66" class="sub">~8.4 MiB GDSII</text>
+    <text x="14" y="81" class="sub">~6.2 MiB netlist.v</text>
+  </g>
+
+  <text x="24" y="168" class="sub">*Educational RTL-to-GDSII flow — FEOL DRC checks were disabled in the supplied runset; not foundry sign-off or a fabricated chip.</text>
+</svg>
