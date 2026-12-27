@@ -16,23 +16,19 @@
 
 <br /><br />
 
-<!-- ACTION BAR -->
+<!-- ACTION BAR (wraps cleanly on mobile) -->
 <a href="https://prasanth-portfoilo.netlify.app/" target="_blank">
   <img src="https://img.shields.io/badge/Portfolio-prasanth--portfoilo.netlify.app-7C3AED?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" />
 </a>
-&nbsp;
 <a href="https://www.linkedin.com/in/prasanth-k-741b64381/" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-prasanth--k-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
-&nbsp;
 <a href="https://github.com/prasanthkum22-PRO" target="_blank">
   <img src="https://img.shields.io/badge/GitHub-prasanthkum22--PRO-161B22?style=for-the-badge&logo=github&logoColor=E6EDF3" alt="GitHub" />
 </a>
-&nbsp;
 <a href="mailto:prasanth.kum22@gmail.com">
   <img src="https://img.shields.io/badge/Email-prasanth.kum22%40gmail.com-A855F7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
-&nbsp;
 <a href="https://www.instagram.com/entrepreneur_tn25/" target="_blank">
   <img src="https://img.shields.io/badge/Instagram-entrepreneur__tn25-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
 </a>
@@ -43,11 +39,9 @@
 <a href="https://github.com/prasanthkum22-PRO" aria-label="Profile Views">
   <img src="https://komarev.com/ghpvc/?username=prasanthkum22-PRO&label=PROFILE%20VIEWS&color=7C3AED&style=flat-square" alt="Profile Views" />
 </a>
-&nbsp;
 <a href="https://github.com/prasanthkum22-PRO?tab=followers" aria-label="Followers">
   <img src="https://img.shields.io/github/followers/prasanthkum22-PRO?label=FOLLOWERS&labelColor=161B22&color=A855F7&style=flat-square" alt="Followers" />
 </a>
-&nbsp;
 <a href="mailto:prasanth.kum22@gmail.com" aria-label="Open to internships and collaboration">
   <img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20INTERNSHIPS%20%26%20COLLAB-0891B2?labelColor=161B22&style=flat-square" alt="Status: Open to internships and collaborations" />
 </a>
@@ -77,12 +71,10 @@ I enjoy working at the intersection of **software and hardware engineering** —
 
 My interests lie in exploring the connection between software and hardware engineering.
 
-| Domain | Focus Areas &amp; Details |
-| :--- | :--- |
-| **VLSI &amp; Digital Design** | Digital electronics, Verilog HDL, RTL architecture, testbench simulation, synthesis (Yosys), and open-source SKY130 physical design (OpenROAD &amp; KLayout). |
-| **Software Development** | Modern responsive web applications, Android projects, Firebase-backed platforms, and practical software solutions focused on usability and clean architecture. |
-| **Embedded Systems &amp; IoT** | Prototyping with ESP32 and STM32 microcontrollers, biometric &amp; analog sensors, Wi-Fi / UART wireless communication, and real-time connected dashboards. |
-| **AI &amp; Hardware Acceleration** | Learning how machine learning concepts (such as fixed-point neural networks) can be implemented in digital hardware and resource-efficient systems. |
+- **VLSI & Digital Design** — Digital electronics, Verilog HDL, RTL architecture, testbench simulation, synthesis (Yosys), and open-source SKY130 physical design (OpenROAD & KLayout).
+- **Software Development** — Modern responsive web applications, Android projects, Firebase-backed platforms, and practical software solutions focused on usability and clean architecture.
+- **Embedded Systems & IoT** — Prototyping with ESP32 and STM32 microcontrollers, biometric & analog sensors, Wi-Fi / UART wireless communication, and real-time connected dashboards.
+- **AI & Hardware Acceleration** — Learning how machine learning concepts (such as fixed-point neural networks) can be implemented in digital hardware and resource-efficient systems.
 
 <br />
 
@@ -90,53 +82,25 @@ My interests lie in exploring the connection between software and hardware engin
 
 ## `03` &nbsp;Selected Projects
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3>BioSync — Fingerprint Attendance</h3>
-      <p>ESP32 + R307 optical scanner synced to a React 18 / Vite dashboard via Firebase RTDB with remote enroll/delete, NTP sync &amp; CSV export.</p>
-      <p>
-        <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32" />
-        <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
-        <img src="https://img.shields.io/badge/React%2018-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React 18" />
-      </p>
-      <a href="https://github.com/prasanthkum22-PRO/Fingerprint-Attendance-System">Repo</a> &nbsp;•&nbsp;
-      <a href="https://fingerprintattendancesystem.vercel.app/">Live Demo ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>ESP32 Wi-Fi Movement Visualizer</h3>
-      <p>Experimental RSSI RF disturbance detector with Arduino firmware, 10 s noise calibration, Tkinter room visualizer, Matplotlib chart &amp; CSV export.</p>
-      <p>
-        <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32" />
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" alt="Matplotlib" />
-      </p>
-      <a href="https://github.com/prasanthkum22-PRO/ESP32-Wi-Fi-Human-Movement-Visualizer">Repo</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Personal Portfolio</h3>
-      <p>Responsive portfolio featuring dynamic projects, blog, certificates modal, and hardware/web project guides backed by Firebase Firestore.</p>
-      <p>
-        <img src="https://img.shields.io/badge/HTML%20%2F%20CSS%20%2F%20JS-7C3AED?style=flat-square" alt="HTML CSS JS" />
-        <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
-      </p>
-      <a href="https://github.com/prasanthkum22-PRO/PRASANTH-PROTFOLIO">Repo</a> &nbsp;•&nbsp;
-      <a href="https://prasanth-portfoilo.netlify.app/">Live Site ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>QTRNG — Quantum File Encryption</h3>
-      <p>AES-256-GCM desktop encryption app paired with an STM32 Blue Pill SPAD QTRNG module over USB serial (von Neumann extraction + Demo Mode).</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/STM32-03234B?style=flat-square" alt="STM32" />
-        <img src="https://img.shields.io/badge/AES--256-7C3AED?style=flat-square" alt="AES-256" />
-      </p>
-      <a href="https://github.com/prasanthkum22-PRO/qtrng">Repo</a>
-    </td>
-  </tr>
-</table>
+### BioSync — Fingerprint Attendance
+ESP32 + R307 optical scanner synced to a React 18 / Vite dashboard via Firebase RTDB with remote enroll/delete, NTP sync & CSV export.  
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) ![React 18](https://img.shields.io/badge/React%2018-61DAFB?style=flat-square&logo=react&logoColor=black)  
+**[Repository](https://github.com/prasanthkum22-PRO/Fingerprint-Attendance-System)** · **[Live Demo ↗](https://fingerprintattendancesystem.vercel.app/)**
+
+### ESP32 Wi-Fi Movement Visualizer
+Experimental RSSI RF disturbance detector with Arduino firmware, 10 s noise calibration, Tkinter room visualizer, Matplotlib chart & CSV export.  
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)  
+**[Repository](https://github.com/prasanthkum22-PRO/ESP32-Wi-Fi-Human-Movement-Visualizer)**
+
+### Personal Portfolio
+Responsive portfolio featuring dynamic projects, blog, certificates modal, and hardware/web project guides backed by Firebase Firestore.  
+![HTML CSS JS](https://img.shields.io/badge/HTML%20%2F%20CSS%20%2F%20JS-7C3AED?style=flat-square) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)  
+**[Repository](https://github.com/prasanthkum22-PRO/PRASANTH-PROTFOLIO)** · **[Live Site ↗](https://prasanth-portfoilo.netlify.app/)**
+
+### QTRNG — Quantum File Encryption
+AES-256-GCM desktop encryption app paired with an STM32 Blue Pill SPAD QTRNG module over USB serial (von Neumann extraction + Demo Mode).  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![STM32](https://img.shields.io/badge/STM32-03234B?style=flat-square) ![AES-256](https://img.shields.io/badge/AES--256-7C3AED?style=flat-square)  
+**[Repository](https://github.com/prasanthkum22-PRO/qtrng)**
 
 <details>
 <summary><b>More projects — Kenko AI · Desktop Pet 3D · Avenito · BioSync diagram</b></summary>
@@ -161,11 +125,14 @@ My interests lie in exploring the connection between software and hardware engin
 
 ## `04` &nbsp;Education
 
-| Period | Qualification | Institution | Highlights |
-| :---: | :--- | :--- | :--- |
-| **Present** | **B.E. — Electronics &amp; Communication Engineering** | **GTEC Engineering College, Vellore** | Digital electronics, embedded systems, IoT prototyping &amp; VLSI/RTL exploration. |
-| **Jul 2024 – Jul 2025** | **Honours Diploma in Computer Application (HDCA)** | **CSC Computer Software College, Arni** | **Overall Grade: A (Excellent)** in all 10 subjects — HTML5 &amp; CSS3, MySQL, C, C++, Python, MS-Office &amp; Digital Marketing. |
-| **Completed** | **School Education** | **JVM Schools, Arni** | Completed higher secondary schooling. |
+- **B.E. — Electronics & Communication Engineering** *(Present)*  
+  **GTEC Engineering College, Vellore** — Digital electronics, embedded systems, IoT prototyping & VLSI/RTL exploration.
+
+- **Honours Diploma in Computer Application (HDCA)** *(Jul 2024 – Jul 2025)*  
+  **CSC Computer Software College, Arni** — **Overall Grade: A (Excellent)** in all 10 subjects (HTML5 & CSS3, MySQL, C, C++, Python, MS-Office & Digital Marketing).
+
+- **School Education** *(Completed)*  
+  **JVM Schools, Arni** — Completed higher secondary schooling.
 
 <br />
 
@@ -174,16 +141,16 @@ My interests lie in exploring the connection between software and hardware engin
 ## `05` &nbsp;Activity &amp; Stats
 
 <div align="center">
-  <img height="168em" src="https://github-readme-stats.vercel.app/api?username=prasanthkum22-PRO&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=22D3EE&text_color=E6EDF3&ring_color=7C3AED" alt="GitHub Stats" />
-  <img height="168em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prasanthkum22-PRO&layout=compact&hide_border=true&bg_color=0D1117&title_color=A855F7&text_color=E6EDF3" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=prasanthkum22-PRO&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=22D3EE&text_color=E6EDF3&ring_color=7C3AED" alt="GitHub Stats" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prasanthkum22-PRO&layout=compact&hide_border=true&bg_color=0D1117&title_color=A855F7&text_color=E6EDF3" alt="Top Languages" width="49%" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=prasanthkum22-PRO&hide_border=true&background=0D1117&stroke=30363D&ring=A855F7&fire=22D3EE&currStreakLabel=A855F7&sideLabels=E6EDF3&dates=8B949E&currStreakNum=E6EDF3&sideNums=E6EDF3" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=prasanthkum22-PRO&hide_border=true&background=0D1117&stroke=30363D&ring=A855F7&fire=22D3EE&currStreakLabel=A855F7&sideLabels=E6EDF3&dates=8B949E&currStreakNum=E6EDF3&sideNums=E6EDF3" alt="GitHub Streak" width="100%" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=prasanthkum22-PRO&bg_color=0D1117&color=E6EDF3&line=A855F7&point=22D3EE&area=true&area_color=7C3AED&hide_border=true" alt="Activity Graph" width="96%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=prasanthkum22-PRO&bg_color=0D1117&color=E6EDF3&line=A855F7&point=22D3EE&area=true&area_color=7C3AED&hide_border=true" alt="Activity Graph" width="100%" />
 </div>
 
 <br />
@@ -199,19 +166,15 @@ My interests lie in exploring the connection between software and hardware engin
 <a href="https://prasanth-portfoilo.netlify.app/" target="_blank">
   <img src="https://img.shields.io/badge/Portfolio-prasanth--portfoilo.netlify.app-7C3AED?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" />
 </a>
-&nbsp;
 <a href="https://www.linkedin.com/in/prasanth-k-741b64381/" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-prasanth--k-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
-&nbsp;
 <a href="https://github.com/prasanthkum22-PRO" target="_blank">
   <img src="https://img.shields.io/badge/GitHub-prasanthkum22--PRO-161B22?style=for-the-badge&logo=github&logoColor=E6EDF3" alt="GitHub" />
 </a>
-&nbsp;
 <a href="mailto:prasanth.kum22@gmail.com">
   <img src="https://img.shields.io/badge/Email-prasanth.kum22%40gmail.com-A855F7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
-&nbsp;
 <a href="https://www.instagram.com/entrepreneur_tn25/" target="_blank">
   <img src="https://img.shields.io/badge/Instagram-entrepreneur__tn25-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
 </a>
