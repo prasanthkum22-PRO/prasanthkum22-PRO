@@ -56,7 +56,7 @@
 <br />
 
 <!-- ═══════════════════════════════════════════════════════════════════════
-     SECTION 01 — SELECTED PROJECTS (2-up on Laptop, Full-width on Mobile)
+     SECTION 01 — SELECTED PROJECTS (Full-width edge-to-edge on all screens)
      ═══════════════════════════════════════════════════════════════════════ -->
 
 <div align="center">
@@ -68,13 +68,19 @@
 <br /><br />
 
 <a href="https://github.com/prasanthkum22-PRO/Fingerprint-Attendance-System" target="_blank">
-  <img src="./assets/proj-01.jpg" alt="01 BioSync Attendance — ESP32, Firebase & React" width="420" />
+  <img src="./assets/proj-01.jpg" alt="01 BioSync Attendance — ESP32, Firebase & React" width="100%" />
 </a>
+
+<br /><br />
+
 <a href="https://github.com/prasanthkum22-PRO/AI-Shape-Classifier-RTL-to-GDSII" target="_blank">
-  <img src="./assets/proj-02.jpg" alt="02 AI Shape Classifier — RTL-to-GDSII Hardware" width="420" />
+  <img src="./assets/proj-02.jpg" alt="02 AI Shape Classifier — RTL-to-GDSII Hardware" width="100%" />
 </a>
+
+<br /><br />
+
 <a href="https://prasanth-portfoilo.netlify.app/" target="_blank">
-  <img src="./assets/project-03.svg" alt="03 Personal Portfolio — HTML, JS & Firebase CMS" width="420" />
+  <img src="./assets/project-03.svg" alt="03 Personal Portfolio — HTML, JS & Firebase CMS" width="100%" />
 </a>
 
 </div>
@@ -107,14 +113,20 @@
 
 <!-- ═══════════════════════════════════════════════════════════════════════
      SECTION 02 — EDUCATION & SKILLS · WORK PROCESS · QUOTE
-     (Exact 4:5 ratio — 2-up on Laptop, Full-width edge-to-edge on Mobile)
+     (Full-width edge-to-edge on all mobile, tablet & desktop screens)
      ═══════════════════════════════════════════════════════════════════════ -->
 
 <div align="center">
 
-<img src="./assets/card-edu-skills.svg" alt="Education and Skills" width="420" />
-<img src="./assets/card-process.svg" alt="Work Process 01 to 05" width="420" />
-<img src="./assets/card-quote.jpg" alt="Good engineering is not just how it looks, but how it works — Prasanth" width="420" />
+<img src="./assets/card-edu-skills.svg" alt="Education and Skills" width="100%" />
+
+<br /><br />
+
+<img src="./assets/card-process.svg" alt="Work Process 01 to 05" width="100%" />
+
+<br /><br />
+
+<img src="./assets/card-quote.jpg" alt="Good engineering is not just how it looks, but how it works — Prasanth" width="100%" />
 
 </div>
 
@@ -129,8 +141,9 @@
 <br />
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=prasanthkum22-PRO&show_icons=true&hide_border=true&bg_color=0A0A0A&title_color=EF4444&icon_color=DC2626&text_color=E5E5E5&ring_color=DC2626" alt="GitHub Stats" width="420" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prasanthkum22-PRO&layout=compact&hide_border=true&bg_color=0A0A0A&title_color=EF4444&text_color=E5E5E5" alt="Top Languages" width="420" />
+  <img src="https://github-readme-stats.vercel.app/api?username=prasanthkum22-PRO&show_icons=true&hide_border=true&bg_color=0A0A0A&title_color=EF4444&icon_color=DC2626&text_color=E5E5E5&ring_color=DC2626" alt="GitHub Stats" width="100%" />
+  <br /><br />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prasanthkum22-PRO&layout=compact&hide_border=true&bg_color=0A0A0A&title_color=EF4444&text_color=E5E5E5" alt="Top Languages" width="100%" />
 </div>
 
 <div align="center">
