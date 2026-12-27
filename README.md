@@ -184,6 +184,36 @@ My interests lie in exploring the connection between software and hardware engin
 
 <br />
 
+---
+
+## `06` &nbsp;Connect With Me
+
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:7C3AED,80:A855F7,100:22D3EE&height=96&section=footer" alt="" width="100%" />
+
+<p>Have a project idea, internship opportunity, or want to collaborate on <strong>web</strong>, <strong>IoT</strong>, or <strong>VLSI</strong>? Feel free to reach out!</p>
+
+<a href="https://prasanth-portfoilo.netlify.app/" target="_blank">
+  <img src="https://img.shields.io/badge/Portfolio-prasanth--portfoilo.netlify.app-7C3AED?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" />
+</a>
+&nbsp;
+<a href="https://www.linkedin.com/in/prasanth-k-741b64381/" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-prasanth--k-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+&nbsp;
+<a href="https://github.com/prasanthkum22-PRO" target="_blank">
+  <img src="https://img.shields.io/badge/GitHub-prasanthkum22--PRO-161B22?style=for-the-badge&logo=github&logoColor=E6EDF3" alt="GitHub" />
+</a>
+&nbsp;
+<a href="mailto:prasanth.kum22@gmail.com">
+  <img src="https://img.shields.io/badge/Email-prasanth.kum22%40gmail.com-A855F7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+&nbsp;
+<a href="https://www.instagram.com/entrepreneur_tn25/" target="_blank">
+  <img src="https://img.shields.io/badge/Instagram-entrepreneur__tn25-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+</a>
+
+<br /><br />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:7C3AED,80:A855F7,100:22D3EE&height=96&section=footer" alt="" width="100%" />
+
 </div>
