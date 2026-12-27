@@ -37,9 +37,19 @@
 <br />
 
 <!-- LIVE COUNTERS -->
-<img src="https://komarev.com/ghpvc/?username=prasanthkum22-PRO&label=PROFILE+VIEWS&color=7C3AED&style=flat-square" alt="GitHub profile view counter for prasanthkum22-PRO" />
-<img src="https://img.shields.io/github/followers/prasanthkum22-PRO?label=FOLLOWERS&color=A855F7&style=flat-square" alt="GitHub follower count for prasanthkum22-PRO" />
-<img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20INTERNSHIPS%20%26%20COLLAB-22D3EE?style=flat-square" alt="Status: Open to internships and collaborations" />
+<p align="center">
+  <a href="https://github.com/prasanthkum22-PRO" aria-label="View GitHub profile">
+    <img src="https://komarev.com/ghpvc/?username=prasanthkum22-PRO&label=PROFILE%20VIEWS&color=7C3AED&style=flat-square" alt="Profile Views for prasanthkum22-PRO" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/prasanthkum22-PRO?tab=followers" aria-label="View GitHub followers">
+    <img src="https://img.shields.io/github/followers/prasanthkum22-PRO?label=FOLLOWERS&labelColor=161B22&color=A855F7&style=flat-square" alt="Followers for prasanthkum22-PRO" />
+  </a>
+  &nbsp;
+  <a href="mailto:prasanth.kum22@gmail.com" aria-label="Contact for internships and collaborations">
+    <img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20INTERNSHIPS%20%26%20COLLAB-0891B2?labelColor=161B22&style=flat-square" alt="Status: Open to internships and collaborations" />
+  </a>
+</p>
 
 </div>
 
