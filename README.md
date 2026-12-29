@@ -69,4 +69,13 @@
 <a href="https://github.com/prasanthkum22-PRO" target="_blank"><b>GitHub</b></a> &nbsp;·&nbsp;
 <a href="mailto:prasanth.kum22@gmail.com"><b>Email</b></a> &nbsp;·&nbsp;
 <a href="https://www.instagram.com/entrepreneur_tn25/" target="_blank"><b>Instagram</b></a>
+
+     <a href="https://gitcolors.vercel.app" target="_blank" rel="noopener">
+  <picture>
+    <source srcset="https://gitcolors.vercel.app/api/svg?username=prasanthkum22-PRO&color=ff2d95&theme=dark&mode=mono&preset=girly&animate=true&emptyColor=neutral" media="(prefers-color-scheme: dark)" />
+    <source srcset="https://gitcolors.vercel.app/api/svg?username=prasanthkum22-PRO&color=ff2d95&theme=light&mode=mono&preset=girly&animate=true&emptyColor=neutral" media="(prefers-color-scheme: light)" />
+    <img src="https://gitcolors.vercel.app/api/svg?username=prasanthkum22-PRO&color=ff2d95&theme=light&mode=mono&preset=girly&animate=true&emptyColor=neutral" width="846" height="132" style="height:auto" />
+  </picture>
+</a>
+
 </div>
